@@ -52,3 +52,44 @@ Run all Lab 5 tests:
 
 ```bash
 python3 -m pytest quiz-05 -v
+```
+
+## Test Results
+
+**Total collected:** 43 tests
+
+- Passed: 42
+- XFailed: 1
+- Failed: 0
+
+The expected failure demonstrates how pytest handles a known incorrect test expectation using `xfail`.
+
+## Review Questions
+
+**1. If stacked parametrize decorators contain 3 and 4 values, how many tests are generated?**
+
+12 tests, because pytest generates every possible combination.
+
+**2. Why use custom parameter IDs?**
+
+Custom IDs make test reports easier to read and help identify which test case failed.
+
+**3. What is the difference between parameterizing a test and parameterizing a fixture?**
+
+Test parameterization runs one test function with different inputs. Fixture parameterization supplies different values to every test that uses that fixture.
+
+**4. What is the advantage of data-driven testing for non-programmer QA testers?**
+
+They can update test data in JSON or CSV files without modifying Python test code.
+
+## Learning Outcomes
+
+After completing this lab, I understand how to:
+
+- Write parameterized test functions.
+- Test multiple input combinations.
+- Improve test reports using custom IDs.
+- Use parameterized fixtures.
+- Manage setup and teardown.
+- Load external test data from JSON and CSV.
+- Apply data-driven testing techniques.
