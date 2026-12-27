@@ -1,0 +1,7 @@
+username,password,expected
+admin,admin123,True
+user1,password123,True
+guest,guest123,True
+admin,wrongpass,False
+unknown,password123,False
+,emptyuser,False

@@ -1,0 +1,22 @@
+[
+    {
+        "number": 2,
+        "expected": true
+    },
+    {
+        "number": 4,
+        "expected": true
+    },
+    {
+        "number": 7,
+        "expected": false
+    },
+    {
+        "number": 9,
+        "expected": false
+    },
+    {
+        "number": 10,
+        "expected": true
+    }
+]
